@@ -118,6 +118,8 @@ Aug 19 - completed the code with Harry git and GitHub tutorial for beginners (fu
 
 Aug 20 - light study - reviewed the code with Harry git and GitHub tutorial for beginners (full course video).
 
+did not study during the period of Aug 21 – Sep 15
+
 September 16 - i studied general relational sql using syntax that is largely related to postgresql, not entirely mysql or postgresql, later in the roadmap I'll study postgresql after that, some day i'll study MySQL if it is necessary
 
 <img src="assets/image-14.jpeg" alt="Study note image" width="300">
@@ -152,7 +154,7 @@ September 22 -
 
 <img src="assets/image-23.jpeg" alt="Study note image" width="300">
 
-Key takeaway - numpy is like in between C++and python, numpy have contiguous memory layout, statically typed and more which resembles with C++ which helps in it faster execution time but uses python syntax, so like front is python back is C ++.
+Key takeaway - numpy is like in between C++and python, numpy have contiguous memory layout, statically typed and more which resembles with C++ which helps in it faster execution time but uses python syntax, so like front is python back is C/C++.
 
 Difficulty - I'm still not much familiar with numpy, it's functions and how they operate not like I don't get it, I just don't have such a grasp to be a bit confident with them, so most probably I will watch a video after I complete it with AI.
 
@@ -166,7 +168,7 @@ Title - numpy for data science | full course | Sagar Chouskey.
 
 Key takeaway -
 
-- Numpy is fast mainly because it's built - in operations do a lot of work in optimized C.
+- Numpy is fast mainly because it's built - in operations do a lot of work in optimized C/C++.
 
 - Numba can be used when normal python code is slow. It JIT - compiled supported code into machine code at runtime.
 
